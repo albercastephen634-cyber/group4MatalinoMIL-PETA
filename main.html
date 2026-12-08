@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Media Archive</title>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- ===== COVER ===== -->
+  <header>
+    <span class="stamp">CONFIDENTIAL</span>
+    <h1>THE MEDIA<br>ARCHIVE</h1>
+    <p>Open a case file to investigate.</p>
+  </header>
+
+  <!-- ===== CASE FOLDERS ===== -->
+  <main>
+      
+    <button class="file" onclick="openCase('case0')"><small>CASE 00</small>
+    <b>The Assignment</b>Whos on the case, and whats at stake?</button>
+    
+    <button class="file" onclick="openCase('case1')"><small>CASE 01</small><b>The lost tape</b>How has media changed over time?</button>
+    
+    <button class="file" onclick="openCase('case2')"><small>CASE 02</small><b>The Snapshot</b>Where does information live today?</button>
+    
+    <button class="file" onclick="openCase('case3')"><small>CASE 03</small><b>The Paper Trail</b>How do we check what is true?</button>
+    
+    <button class="file" onclick="openCase('case4')"><small>CASE 04</small><b>The Last Playback</b>What should we do before sharing?</button>
+    
+    <button class="file" onclick="openCase('case5')"><small>CASE 05</small><b>Sources Log</b>Where did our evidence come from?</button>
+    
+  </main>
+
+  <!-- ===== CASE 00: CURATOR'S STATEMENT ===== -->
+  <dialog id="case0">
+    <h2>The Briefing</h2>
+    <p>Write your 200–300 word curator's statement here.</p>
+    
+    <button class="close" onclick="closeCase(this)">Close file</button>
+  </dialog>
+
+  <!-- ===== CASE 01: VIDEO ===== -->
+  <dialog id="case1">
+    <h2>The Lost Tape</h2>
+    <video controls src="img/video.mp4"></video>
+    <div class="placard">
+      <h3>Note:</h3>
+      <p> Media has evolved from oral storytelling and printed books to radio, television, and now digital platforms, with each shift making information faster, more accessible, and more widely shared. Today's social media and streaming services let anyone create and distribute content instantly, turning audiences from passive consumers into active participants.</p>
+    </div>
+    <button class="close" onclick="closeCase(this)">Close file</button>
+  </dialog>
+
+  <!-- ===== CASE 02: PHOTOS ===== -->
+  <!-- data-desc = the description shown in the placard for that photo -->
+  <dialog id="case2">
+    <h2>Photo Evidence</h2>
+    <div id="album">
+
+      <figure data-desc="Sometimes, there are things that stop us from getting the information we need. We should learn to look beyond these barriers and find the truth.">
+        <img src="IMG/photo1.jpeg" alt="Photo 1">
+        <figcaption><b>Behind the Barriers of Information</b></figcaption>
+      </figure>
+
+      <figure data-desc="A small solar-powered wall light is mounted on a plain wall, shown here to represent an original idea or creation. Just as the design of this light belongs to its maker, intellectual property and copyright protect the ideas behind a work, ensuring creators keep control over who can copy, use, or profit from what they made.">
+        <img src="IMG/photo2.jpeg" alt="Photo 2">
+        <figcaption><b>Protect the Origin</b></figcaption>
+      </figure>
+
+      <figure data-desc="when information is locked away, people are prevented from learning the truth. It reminds us that everyone deserves access to important information.">
+        <img src="IMG/photo3.jpeg" alt="Photo 3">
+        <figcaption><b>Beyond Yhe Lock</b></figcaption>
+      </figure>
+
+      <figure data-desc="This photo features a locked door, seems almost like a fortress keeping the dangers outside coveting the treasure inside. Just like how copyright does for intellectual properties.">
+        <img src="IMG/photo4.jpeg" alt="Photo 4">
+        <figcaption><b>Locked In</b></figcaption>
+      </figure>
+
+      <figure data-desc="Every original creation deserves recognition and protection. Patents give inventors legal rights over their inventions and help prevent unauthorized use or copying.">
+        <img src="IMG/photo5.jpeg" alt="Photo 5">
+        <figcaption><b>"Title Whose work is it?"</b></figcaption>
+      </figure>
+
+      <figure data-desc="The television screen symbolizes a powerful voice that can shape people's thoughts and beliefs. Like a puppet master, propaganda uses media to influence how people see and understand the world.">
+        <img src="IMG/photo6.jpeg" alt="Photo 6">
+        <figcaption><b>The Screen that Speaks for Everyone</b></figcaption>
+      </figure>
+
+      <figure data-desc="When false warnings are posted right beside actual piles of trash, people easily overlook real rules and keep dumping garbage anyway. It shows how misinformation gets lost in the noise when facts aren't clearly seen or respected">
+        <img src="IMG/photo7.jpeg" alt="Photo 7">
+        <figcaption><b>Trash</b></figcaption>
+      </figure>
+
+    </div>
+    <div class="controls">
+      <button onclick="flip(-1)">Back</button>
+      <span id="count"></span>
+      <button onclick="flip(1)">Flip</button>
+    </div>
+    <div class="placard">
+      <h3>Description</h3>
+      <p id="desc"></p>
+    </div>
+    <button class="close" onclick="closeCase(this)">Close file</button>
+  </dialog>
+
+  <!-- ===== CASE 03: ARTICLE ===== -->
+  <dialog id="case3">
+    <h2>Deceived Reality</h2>
+    <div class="placard">  
+      <p><b>‎‎People read posts, videos, and headlines on the internet every day. Think about thousands of people potentially becoming aware of one piece of information in a handful of seconds with only one click. However, not everything posted on the Internet is true. Yet misinformation circulates readily when people are quick to accept and share posts without checking if they are true or not. It is both a responsibility issue and a technology issue.
+‎
+‎Social media amplifies the ease of looking up information but that also makes it harder to stop misinformation. Some posts use confusing headlines, changed pictures, and false stories to get people's attention. Consequently, people may fall for posts with lots of likes, shares, or comments, because they are popular. But a post does not have to be popular to be true. Posts can reach millions of people and still spread false information.
+‎
+‎The problem with social networks is that they make it easy for users to find information, but they also make it more difficult to prevent misinformation. Certain posts use deceitful headlines, altered images, and invented accounts to attract viewers. With the other said, people may buy into a post because it has loads of likes, shares or comments, because it's popular. But just because something is popular does not mean it is true. Even when millions of people have viewed a post, it is possible for misinformation to be spread. 
+‎
+‎Because of artificial intelligence, it is harder to recognize false information. Artificial intelligence can make images or videos but also sounds that look and sound real - people often mistake this material for things that actually happened. In particular older adults are often unfamiliar with the technology, which means they are more likely to think it is real. When individuals don't check what they see, they believe false posts and send them to others. On that account it is important that people learn how to spot media made by artificial intelligence plus check the facts in it before they trust it.
+‎
+‎It isn't only journalists and media companies that must prevent the spread of false claims, because everyone is part of this effort. In every part of the community, internet users are responsible for stopping false information. Students parents (next to teachers) and others must be careful about what they read and watch. It is a benefit to have access to information. But it is also a duty to use it with care.
+‎
+Misinformation can influence how people think and behave in the post they encountered. This can fill them with fear, give rise to disputes and cause people to make poorly informed decisions on the basis of unverified statements. Furthermore, misinformation can have a very negative impact on a community wherein it affects the whole community when it is shared on to the wrong people. Moreover, it may also result in damage to credibility if you cite inaccurate claims and evidence in school or work.
+
+‎To stop a small action from causing more trouble, a person should pause before clicking on a link, look for evidence before believing a claim and check if it is true before sending it to others. People need to trust facts instead of rumors and they need to look at proof instead of opinions. It is always better to choose what's true. In the end the work of keeping information accurate is up to each person.
+‎</b></p>
+     
+    </div>
+    <button class="close" onclick="closeCase(this)">Close file</button>
+  </dialog>
+
+  <!-- ===== CASE 04: PODCAST ===== -->
+  <dialog id="case4">
+    <h2>The Recording</h2>
+    <audio controls src="podcast.mp3"></audio>
+    <div class="placard">
+      <h3>Note:</h3>
+      
+      <p><b>Design:</b> Explain at least three elements or principles.</p>
+    
+    </div>
+    <button class="close" onclick="closeCase(this)">Close file</button>
+  </dialog>
+
+  <!-- ===== CASE 05: CREDITS ===== -->
+  <dialog id="case5">
+    <h2>Sources Log</h2>
+    <p>Members:</p>
+    <p>Alberca, Bangate, Cabayanan, Gamba, Ligutan, Ocleana, and Serrano</p>
+    
+    <p>Music: CapCut free music library</p>
+    
+    <button class="close" onclick="closeCase(this)">Close file</button>
+  </dialog>
+  
+  <!-- ===== SCRIPT ===== -->
+  <script>
+    const photos = document.querySelectorAll("#album figure");
+    let current = 0;
+
+    function openCase(id) {
+      document.getElementById(id).showModal();
+    }
+
+    function closeCase(button) {
+      const box = button.closest("dialog");
+      box.querySelectorAll("video, audio").forEach(m => m.pause());
+      box.close();
+    }
+
+    function showPhoto() {
+      photos.forEach((p, i) => p.hidden = i !== current);
+      document.getElementById("count").textContent = (current + 1) + " / " + photos.length;
+      document.getElementById("desc").textContent = photos[current].dataset.desc || "";
+    }
+
+    function flip(step) {
+      current = (current + step + photos.length) % photos.length;
+      showPhoto();
+      photos[current].animate(
+        [{ transform: "rotateY(" + 90 * step + "deg)" }, { transform: "rotateY(0deg)" }],
+        { duration: 350 }
+      );
+    }
+
+    showPhoto();
+  </script>
+</body>
+</html>
